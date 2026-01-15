@@ -1,0 +1,5 @@
+8461717181:AAFScWybeKJ1WGJgJhm_omu4qKRhjEtLOks
+
+ID - 102214
+
+python bot.py
